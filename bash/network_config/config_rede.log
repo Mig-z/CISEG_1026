@@ -1,0 +1,22 @@
+18/12/2026 22:07:57 === Start ===
+18/12/2026 22:08:54 [OK] Interface ens33 active
+18/12/2026 22:08:54 [OK] IP 192.168.120.25/25 assigned 
+18/12/2026 22:08:54 [OK] Gateway 192.168.120.1 assigned
+18/12/2026 22:08:54 [OK] DNS 192.168.120.1 e 1.1.1.1 assigned
+18/12/2026 22:08:54 [OK] Interface is active
+18/12/2026 22:08:54 [OK] IP confirmed on interface
+18/12/2026 22:08:57 [FAIL] Gateway ping
+18/12/2026 22:09:00 [FAIL] Ping 8.8.8.8
+18/12/2026 22:09:38 [FAIL] Resolve name (google.com)
+18/12/2026 22:09:38 === END ===
+18/12/2026 22:16:22 === Start ===
+18/12/2026 22:16:53 [OK] Interface ens33 active
+18/12/2026 22:16:53 [OK] IP 192.168.1.200/24 assigned 
+18/12/2026 22:16:53 [OK] Gateway 192.168.1.2 assigned
+18/12/2026 22:16:53 [OK] DNS 1.1.1.1 e 8.8.8.8 assigned
+18/12/2026 22:16:53 [OK] Interface is active
+18/12/2026 22:16:53 [OK] IP confirmed on interface
+18/12/2026 22:16:54 [OK] Gateway ping
+18/12/2026 22:16:55 [OK] Ping 8.8.8.8
+18/12/2026 22:16:55 [OK] Resolve name (google.com)
+18/12/2026 22:16:55 === END ===
